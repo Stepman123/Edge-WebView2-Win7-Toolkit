@@ -56,7 +56,7 @@
 
 ## 📖 Инструкция по использованию
 
-1. Скачайте официальный автономный установщик Edge x64 ([например, с Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=webview2%20x64%20109)) и положите его в папку со скриптом.
+1. Скачайте официальный автономный установщик Edge x64 ([с Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=webview2%20x64%20109)) и положите его в папку со скриптом.
 2. Запустите `Edge_Win7_Toolkit_RU.bat` от имени администратора.
 3. В главном меню выберите пункт `[1]` для установки:
    * Скрипт найдёт пакет, распакует полезную нагрузку во временную папку.
