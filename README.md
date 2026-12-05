@@ -47,7 +47,6 @@ Installing and maintaining modern Edge or WebView2 on Windows 7 poses several te
 ## 🛠 Prerequisites
 
 * **Target OS:** Windows 7 SP1 (x64) with Administrator privileges.
-* **Console Font:** **Consolas** or **Lucida Console** (set in `cmd.exe` properties).
 * **Archiver:** **7-Zip** (`7z.exe` / `7za.exe`) installed or placed in the script directory.
 * **For Builds 110+:** **VxKex** or **Second System (SS)** installed.
 * **Source Installer:** Official Microsoft Edge standalone installer (`.exe`) placed in the script folder or subfolder.
@@ -56,7 +55,7 @@ Installing and maintaining modern Edge or WebView2 on Windows 7 poses several te
 
 ## 📖 Quick Start
 
-1. Place your downloaded Edge standalone installer x64 in the toolkit directory.
+1. Place your downloaded Edge standalone installer x64 in the toolkit directory. https://www.catalog.update.microsoft.com/Search.aspx?q=webview2%20x64%20109
 2. Run `Edge_Win7_Toolkit_EN.bat` as Administrator.
 3. Select option `[1]` to install:
    * The script scans and unpacks the installer.
